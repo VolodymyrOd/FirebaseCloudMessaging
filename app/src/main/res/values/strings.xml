@@ -7,5 +7,6 @@
     <string name="prompt_email">Email</string>
     <string name="prompt_password">Password</string>
     <string name="forgot_password">Forgot Password</string>
+    <string name="google_client_id">YOUR_CLIENT_ID.apps.googleusercontent.com</string>
 
 </resources>
